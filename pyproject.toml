@@ -1,0 +1,33 @@
+[project]
+name = "huy-ocr"
+version = "0.1.0"
+description = "Invoice OCR pipeline starter"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=1.13.0",
+  "numpy>=1.26.0",
+  "opencv-python>=4.10.0.84",
+  "paddleocr>=3.4.1",
+  "paddlepaddle>=3.3.1",
+  "pillow>=10.2.0,<13",
+  "pydantic>=2.0.0",
+  "pyyaml>=6.0.2,<7",
+  "timm>=1.0.26",
+  "transformers>=4.51,<4.58",
+  "ultralytics>=8.3.0",
+  "vietocr>=0.3.13",
+]
+
+[project.optional-dependencies]
+ocr = [
+  "paddleocr>=3.0.0",
+  "paddlepaddle>=3.0.0",
+  "torch>=2.0.0",
+  "vietocr>=0.3.13",
+]
+vlm = [
+  "qwen-vl-utils>=0.0.8",
+  "torch>=2.0.0",
+  "torchvision>=0.15.0",
+]
